@@ -1,0 +1,5 @@
+## Copie este archivo como local.properties (NO se sube a Git) y ajuste la URL de la API.
+## Emulador de Android Studio (valor por defecto si no se define):
+api.base.url=http://10.0.2.2:5080/
+## Dispositivo físico en la misma red Wi-Fi: use la IP local de su PC, por ejemplo:
+#api.base.url=http://192.168.1.50:5080/
